@@ -12,8 +12,6 @@
 - Canva
 
 ##  Projects
-- UPI Fraud Detection (Beginner Project)
-- Customer Churn Analysis
 - Digital Literacy Infographic
 
 ##  Contact
