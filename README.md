@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm [Dipender gill] 
 
-<!--
-**dipendergill18/dipendergill18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##  About Me
+- I am a first-year Integrated M.Tech student
+- I am currently learning Python and basic programming
+- I am interested in technology and Data Science 
+- I am building my skills step by step
 
-Here are some ideas to get you started:
+## Skills
+- Python (Beginner)
+- MS Excel
+- Canva
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Projects
+- UPI Fraud Detection (Beginner Project)
+- Customer Churn Analysis
+- Digital Literacy Infographic
+
+##  Contact
+- Email: dipender.25mip10159@vitbhopal.ac.in
